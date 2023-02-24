@@ -1,6 +1,15 @@
 Welcome to the Static_web wiki!
 
 
+To open a Chrome browser in application mode (without url panel)
+
+```
+start chrome --app="https://github.com/lauler1/GUI_web_wasm"
+```
+
+To run Chromium with an static application
+
+```
 Running app file:///C:/Temp/ungoogled-chromium-portable-win64-103.0.5060.114-15/www/index.htm
 
 C:\Temp\ungoogled-chromium-portable-win64-103.0.5060.114-15\ungoogled-chromium-portable.exe --app="file:///C:/Temp/www/index.html"
@@ -13,5 +22,6 @@ C:\Temp\ungoogled-chromium-portable-win64-103.0.5060.114-15\ungoogled-chromium-p
 :: For the list of Chromium commands, see: https://peter.sh/experiments/chromium-command-line-switches/
 
 
+```
 
 
